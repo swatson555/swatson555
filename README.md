@@ -1,7 +1,4 @@
-This profile acts as a central repository for open-source implementations of language machinery, hardware interfaces, and R6RS Scheme libraries.
-
-All pinned projects below are **MIT/BSD licensed** and actively maintained.
-I review issues and welcome pull requests.
+All pinned projects below are **MIT/BSD licensed** and actively maintained. I review issues and welcome pull requests.
 
 ---
 
